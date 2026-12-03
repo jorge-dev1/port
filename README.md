@@ -83,7 +83,7 @@ traced indirect light), no popping objects, the intro movie playing as it should
 
    ```powershell
    git clone [https://github.com/ReTerryDavis/ReVIctory](https://github.com/jorge-dev1/port)
-   cd ReVIctory
+   cd port
    copy victory.example.toml victory.toml
    ```
 
